@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <h2 class="logo">GasBooking</h2>
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/register">Register</a></li>
+        <li><a href="/login">User Login</a></li>
+        <li><a href="/admin">Admin</a></li>
+    </ul>
+</nav>
+
+<section class="about-page">
+    <div class="brands-container">
+
+        <!-- ABOUT SYSTEM -->
+        <div class="brand-box">
+            <h2>About Our System</h2>
+            <p>
+                <img src="/static/system.png" class="brand-img">
+                Our Online Gas Booking System is designed to make LPG booking
+                simple, fast and convenient. Users can register, login and book
+                gas cylinders online without visiting the gas agency physically.
+            </p>
+            <p>
+                The system allows customers to track booking status in real-time,
+                while the admin can approve or reject requests easily. It is
+                developed using Flask, HTML, CSS and SQLite for efficient
+                management and user-friendly experience.
+            </p>
+        </div>
+
+        <!-- HP GAS -->
+        <div class="brand-box">
+            <h2>HP Gas</h2>
+            <p>
+                <img src="/static/hp.png" class="brand-img">
+                HP Gas is operated by Hindustan Petroleum Corporation Limited (HPCL)
+                and is one of India's most trusted LPG brands. It provides safe and
+                reliable LPG services to millions of households across the country.
+            </p>
+            <p>
+                HP Gas focuses on customer safety, timely delivery and digital
+                services like online booking and refill tracking, making it a
+                preferred choice for many users.
+            </p>
+        </div>
+
+        <!-- BHARAT GAS -->
+        <div class="brand-box">
+            <h2>Bharat Gas</h2>
+            <p>
+                <img src="/static/bharat.png" class="brand-img">
+                Bharat Gas is provided by Bharat Petroleum Corporation Limited (BPCL).
+                It has a wide distribution network covering urban as well as rural
+                areas in India.
+            </p>
+            <p>
+                The brand is known for affordability, safety standards and efficient
+                customer service. Bharat Gas also promotes clean fuel usage and
+                supports digital LPG booking facilities.
+            </p>
+        </div>
+
+        <!-- INDANE GAS -->
+        <div class="brand-box">
+            <h2>Indane Gas</h2>
+            <p>
+                <img src="/static/indane.png" class="brand-img">
+                Indane Gas is operated by Indian Oil Corporation Limited (IOCL) and
+                is one of the largest LPG brands in the world. It serves millions
+                of domestic and commercial customers across India.
+            </p>
+            <p>
+                Indane is known for its strong supply network, safety measures and
+                government initiatives like Ujjwala Yojana that promote clean
+                cooking fuel in rural households.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>

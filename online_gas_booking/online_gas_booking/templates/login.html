@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            User Login
+        </title>
+        <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+    </head>
+<body>
+<div class="container"> 
+    <h2>User Login</h2>   
+
+<form method="post">
+<input name="mobile" placeholder="Enter mobile Number">
+<input type="password" name="password" placeholder="Enter Password">
+<input name="customer_no" placeholder="Enter Customer Number">
+
+<button>Login</button>
+<p style="color:red">{{error}}</p>
+<p>New user?
+    <a href="/register">Register here</a>
+</p>
+</form>
+</div>
+</body>
+</html>

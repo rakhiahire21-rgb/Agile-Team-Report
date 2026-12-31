@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gas Booking Page</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+</head>
+<body>
+<div class="container">
+    <h2>Gas Booking</h2>
+
+<form action="/book" method="post">
+    <input name="cname" placeholder="Enter Customer Name" required>
+    <input name="consumer" placeholder="Enter customer Number" required>
+    <input name="mobile" placeholder="Enter Mobile Number" required>
+    <input name="address" placeholder="Enter Address" required>
+    <br><br>
+    <p>Select Gas Brand</p><br>
+    <select name="gas_brand" required>
+    <option>HP</option>
+    <option>Bharat</option>
+    <option>Indane</option>
+</select>
+    <button>Book Gas</button>
+</form>
+
+<!-- error message -->
+<p style="color:red;">{{ error }}</p>
+
+<a href="/status">View Status</a>
+</div>
+</body>
+</html>

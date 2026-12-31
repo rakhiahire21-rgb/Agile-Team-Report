@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            User Register
+        </title>
+        <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+    </head>
+    <body>
+        <div class="container">
+            <h2>User Register</h2>
+         
+<form method="post">
+<input name="name" placeholder="Enter Name">
+<input name="mobile" placeholder="Enter Mobile Number">
+<input name="password" placeholder="Enter Password">
+<input name="password" placeholder="Confirm password">
+<input name="state" placeholder="Enter State">
+<input name="city" placeholder="Enter city">
+<input name="address" placeholder="Enter Address">
+<input name="customer_no" placeholder="Enter Customer Number">
+<div id="brand">
+<p>Enter Gas Brand:<select name="brand" id="brand1"><option>HP Gas - Rs1000</option>
+                                                           <option>Bharat Gas - Rs1100</option>
+                                                           <option>Indane Gas - Rs1200</option></select></p>
+</div><br>
+<button>Register</button>
+<p>
+    Already user?
+    <a href="/login">Login Here</a>
+</p>
+</div>
+</form>
+ </body>
+ </html>

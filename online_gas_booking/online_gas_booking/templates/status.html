@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            gas booking status
+        </title>
+        <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+    </head>
+<body>
+<div class="status-card">
+    <h3>Booking Status</h3>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Address</th>
+            <th>Brand</th>
+            <th>Date</th>
+            <th>Status</th>
+        </tr>
+
+        {% for b in bookings %}
+        <tr>
+            <td>{{ b.id }}</td>
+            <td>{{ b.cname }}</td>
+            <td>{{ b.address }}</td>
+            <td>{{ b.gas_brand }}</td>
+            <td>{{ b.booking_date }}</td>
+            <td class="{% if b.status=='Approved' %}approved{% elif b.status=='Rejected' %}rejected{% else %}pending{% endif %}">
+                {{ b.status }}
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+</div>
+</body>
+</html>

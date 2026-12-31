@@ -1,0 +1,324 @@
+
+
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+/* ===== Body ===== */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* ===== Container ===== */
+.container {
+    background: #fff;
+    width: 400px;
+    padding: 25px 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    width: 350px;
+    margin: 50px auto;
+}
+
+/* ===== Main Heading ===== */
+.container h1 {
+    text-align: center;
+    color:black;
+    margin-bottom: 40px;
+}
+
+/* ===== Page Heading ===== */
+.container h2,
+.container h3 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+/* ===== Subtitle ===== */
+.subtitle {
+    text-align: center;
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 18px;
+}
+
+/* ===== Inputs ===== */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 7px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2f80ed;
+}
+
+/* ===== Button ===== */
+button {
+    width: 100%;
+    padding: 10px;
+    background: #2f80ed;
+    border: none;
+    color: white;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #1c63c7;
+}
+
+/* ===== Links ===== */
+a {
+    display: inline-block;
+    margin-top: 12px;
+    margin-right: 10px;
+    text-decoration: none;
+    color: #2f80ed;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Table ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #2f80ed;
+    color: white;
+}
+
+/* ===== Admin Buttons ===== */
+.btn {
+    padding: 6px 12px;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.btn.approve { background: green; }
+.btn.reject { background: red; }
+
+body{
+    background-image: url("/static/gas_bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+
+
+/* Page background fix */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+div {
+        background: linear-gradient(120deg, #f6f9fc, #e9f2ff); 
+}
+
+/* Card layout */
+.status-card {
+    width: 90%;
+    max-width: 800px;
+    margin: 50px auto;
+    /* background: white; */
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Table fix */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background: #3498db;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Status colors */
+.approved { color: green; font-weight: bold; }
+.rejected { color: red; font-weight: bold; }
+.pending { color: orange; font-weight: bold; }
+
+
+/* RESET */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background:black;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    z-index: 1000;
+}
+
+.logo {
+    color: #00e5ff;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    color:#ccc;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    color: #00e5ff;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    background: none;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero p {
+    margin: 15px 0;
+}
+
+/* BUTTON */
+.btn {
+    background: #00bcd4;
+    padding: 12px 25px;
+    color:white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+
+
+.rolling-msg {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: none;
+    color: wheat;
+    padding: 8px;
+    font-size: 27px;
+}
+
+
+
+
+/* ABOUT PAGE BACKGROUND */
+.about-page {
+    min-height: 100vh;
+    background: url("/static/bg.jpg") no-repeat center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 4 BOX GRID */
+.brands-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 rows layout */
+    gap: 25px;
+    padding: 40px;
+}
+
+/* BOX STYLE */
+.brand-box {
+    background:rgba(0,0,0,0.85);
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: justify;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.brand-box:hover {
+    transform: translateY(-5px);
+    background:rgba(0,0,0,0.7);
+}
+
+/* TITLE */
+.brand-box h2 {
+    text-align: center;
+    color: #00c3ff;
+    margin-bottom: 10px;
+}
+
+/* LOGO STYLE */
+.brand-img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 10px auto;
+}
