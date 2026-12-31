@@ -2,6 +2,8 @@
 
 ##Customer Activity Management System
 
+
+
 ###US-1:customer registration
 As a customer,I Want to Register on the website,So that i can create my   account.
 
